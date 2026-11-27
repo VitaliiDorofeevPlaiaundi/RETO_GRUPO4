@@ -1,0 +1,15 @@
+# Eclipse
+.metadata/
+bin/
+*.class
+.settings/
+
+# IntelliJ (por si alguien lo usa)
+.idea/
+out/
+*.iml
+
+# VS Code y sistema
+.vscode/
+.DS_Store
+Thumbs.db
