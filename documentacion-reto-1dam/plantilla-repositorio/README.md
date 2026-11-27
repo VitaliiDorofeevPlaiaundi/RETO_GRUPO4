@@ -1,8 +1,5 @@
 # RETO · <Nombre de la organización>
 
-<!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
-
-<Qué problema resuelve el proyecto, para quién y qué partes tiene, en 3-4 frases.>
 Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirve para comunicar con los usuarios y almacenar sus datos al nuble. BBDD sirve para controlar los datos obtenidos en web y aplicación.
 
 ## Equipo
@@ -24,8 +21,6 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 - [Evidencias de Git](evidencias/git/proceso.md)
 
 ## Estructura del repositorio
-
-<!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
 
 | Carpeta         | Contenido                                     |
 | --------------- | --------------------------------------------- |
