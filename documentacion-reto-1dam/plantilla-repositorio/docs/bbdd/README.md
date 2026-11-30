@@ -10,38 +10,38 @@
 
 ## Cómo reconstruir la base de datos
 
-Requisitos: <MySQL 8 o MariaDB 10>, usuario con permiso para crear bases de datos.
+Requisitos: MySQL 8, usuario con permiso para crear bases de datos.
 
 Desde la raíz del repositorio:
 
 1. Crear la base de datos vacía:
 
    ```bash
-   mysql -u root -p -e "CREATE DATABASE <nombre_bd>;"
+   mysql -u root -p -e "CREATE DATABASE euskalencounter;"
    ```
 
 2. Crear las tablas:
 
    ```bash
-   mysql -u root -p <nombre_bd> < bbdd/sql/01-esquema.sql
+   mysql -u root -p euskalencounter < bbdd/sql/01-esquema.sql
    ```
 
 3. Cargar los datos de prueba:
 
    ```bash
-   mysql -u root -p <nombre_bd> < bbdd/sql/02-datos-prueba.sql
+   mysql -u root -p euskalencounter < bbdd/sql/02-datos-prueba.sql
    ```
 
 4. Comprobar:
 
    ```bash
-   mysql -u root -p <nombre_bd> -e "SHOW TABLES;"
+   mysql -u root -p euskalencounter -e "SHOW TABLES;"
    ```
 
-   Deben aparecer las tablas: <usuario, reserva, ...>
+   Deben aparecer las tablas: usuarios, eventos, invitados, asientos, eventos_usuarios, eventos_invitados
 
 ## Probado por
 
 | Fecha | Quién | Resultado |
 | --- | --- | --- |
-| <2026-11-xx> | <Nombre> | <Reconstruida sin errores / problemas encontrados> |
+| 2026-11-30 | Oier | Reconstruida sin errores |
