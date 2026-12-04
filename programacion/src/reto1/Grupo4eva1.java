@@ -25,6 +25,7 @@ public class Grupo4eva1 {
 	 * @return 0 si no se ha podido registrar el usuario porque ya existe otro con
 	 *         ese nombre. 1 si ha podido
 	 *         registrar el usuario.
+	 * @author Oier
 	 */
 	private static int registrar(String nombre, String contra) {
 		String[] usuarioAnadido = new String[usuarios.length + 1]; // este es el nuevo array donde guardaremos los
@@ -63,6 +64,7 @@ public class Grupo4eva1 {
 	 * 
 	 * @param usuario: Nombre de usuario con el que se quiere iniciar sesión.
 	 * @param contra:  Contraseña del usuario.
+	 * @author Oier
 	 */
 	private static void inicio(String usuario, String contra) {
 		sesionI = -2;
@@ -81,6 +83,7 @@ public class Grupo4eva1 {
 	 * Enseña el menú indicado
 	 * 
 	 * @param menu: Es el identificador del menú que queremos enseñar.
+	 * @author Oier
 	 */
 	public static void ensenarMenu(int menu) {
 		switch (menu) {
@@ -119,6 +122,9 @@ public class Grupo4eva1 {
 		}
 	}
 
+	/**
+	 * @param args
+	 */
 	public static void main(String[] args) {
 		String nombre, contrasena, op1, op2;
 		int intento, valido;

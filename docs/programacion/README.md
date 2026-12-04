@@ -6,7 +6,7 @@
 
 | Clase | Paquete | Responsabilidad |
 | --- | --- | --- |
-| <UsuarioService> | <com.reto.servicio> | <Alta, búsqueda y baja de usuarios> |
+| Grupo4eva1 | reto1 | Lanza el programa. |
 | <...> | <...> | <...> |
 
 ## Cómo generar el Javadoc
