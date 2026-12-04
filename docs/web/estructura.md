@@ -1,7 +1,5 @@
 # Estructura de la web
 
-<!-- LAB 04: sustituid lo que está entre < > y los ejemplos, y borrad estos comentarios. -->
-
 ## Guía rápida
 
 - **Ver la web:** abrir `web/index.html` en el navegador, o usar la extensión Live Server de VS Code.
@@ -10,45 +8,56 @@
 
 ## Mapa de navegación
 
-<!-- Lista anidada o diagrama Mermaid. Sustituid el ejemplo. -->
-
 ```mermaid
-flowchart LR
-    index[index.html] --> catalogo[catalogo.html]
-    index --> contacto[contacto.html]
-    catalogo --> detalle[detalle.html]
-    detalle --> reserva[reserva.html]
+flowchart TD
+    Menú[Menú];
+    Menú <--> index[index.html] ;
+    Menú <--> conexion[conexion.html];
+    Menú <--> eventos[eventos.html];
+    Menú <--> miCuenta[miCuenta.html];
+    Menú <--> sitios[sitios.html];
 ```
 
 ## Páginas
 
-| Archivo | Finalidad | Se llega desde |
-| --- | --- | --- |
-| index.html | <Portada y acceso a las secciones> | <Todas (logo y menú)> |
-| <contacto.html> | <Formulario de contacto> | <Menú principal> |
+| Archivo       | Finalidad                           | Se llega desde      |
+| ------------- | ----------------------------------- | ------------------- |
+| index.html    | Portada y información general       | Todas (logo y menú) |
+| conexion.html | Formulario de contacto              | Menú principal      |
+| eventos.html  | Presentación de los eventos         | Menú principal      |
+| miCuenta.html | Entrar en cuenta                    | Menú principal      |
+| sitios.html   | Formulario para reservar los sitios | Menú principal      |
 
 ## Bloques comunes
 
-- **Cabecera:** <logo + `nav.menu-principal`>
-- **Pie:** <datos de contacto y enlaces legales>
+- **Cabecera:** logo + menu + `container-inicio` + `navigación`
+- **Pie:** datos de contacto y enlaces legales + `footer-comun` + `footer-superior` + `footer-inferior`
+- **Tarjeta:** datos relacionaods con los eventos + `eventos`
 
 ## Componentes importantes por página
 
-<Solo lo que necesita explicación: tablas dinámicas, galerías, formularios complejos…>
+<Formulario de sitios.html sirve para reservar los sitios>
 
 ## Formularios
 
-| Página | Campo | Tipo HTML | Dato del RETO (tabla.columna o clase) |
-| --- | --- | --- | --- |
-| <contacto.html> | <email> | <email, required> | <usuario.email> |
+| Página        | Campo      | Tipo HTML          | Dato del RETO (tabla.columna o clase) |
+| ------------- | ---------- | ------------------ | ------------------------------------- |
+| miCuenta.html | email      | email, required    | Correo electrónico                    |
+| miCuenta.html | contraseña | password, required | Contraseña                            |
+| sitios.html   | ZONA 1     | checkbox           | Asiento                               |
+| sitios.html   | ZONA 2     | checkbox           | Asiento                               |
 
 ## Accesibilidad y validación
 
-| Comprobación | Estado | Observaciones |
-| --- | --- | --- |
-| `lang` en `<html>` | <Sí / No> | |
-| `alt` en todas las imágenes | <Sí / No> | |
-| `<label>` en todos los campos | <Sí / No> | |
-| Un solo `<h1>` por página | <Sí / No> | |
-| Validador W3C sin errores | <Sí / No> | <Errores pendientes → pendientes.md> |
-| Lighthouse, accesibilidad | <0-100> | <Página analizada> |
+| Comprobación                          | Estado | Observaciones                         |
+| ------------------------------------- | ------ | ------------------------------------- |
+| `lang` en `<html>`                    | Sí     |                                       |
+| `alt` en todas las imágenes           | Sí     |                                       |
+| `<label>` en todos los campos         | Sí     |                                       |
+| Un solo `<h1>` por página             | Sí     |                                       |
+| Validador W3C sin errores             | Sí     |                                       |
+| Lighthouse, accesibilidad (Equal Web) | 97.4   | index.html, No hemos visto Lighthouse |
+| accesibilidad (Equal Web)             | 95.4   | eventos.html                          |
+| accesibilidad (Equal Web)             | 95.4   | miCuenta.html                         |
+| accesibilidad (Equal Web)             | 95.4   | sitios.html                           |
+| accesibilidad (Equal Web)             | 97.4   | conexion.html                         |
