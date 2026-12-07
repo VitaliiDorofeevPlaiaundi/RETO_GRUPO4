@@ -1,4 +1,4 @@
-# RETO · <Nombre de la organización>
+# RETO · Euskal Encounter
 
 Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirve para comunicar con los usuarios y almacenar sus datos al nuble. BBDD sirve para controlar los datos obtenidos en web y aplicación.
 
@@ -6,8 +6,8 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 | Integrante                | Usuario Git           | Responsabilidad principal |
 | ------------------------- | --------------------- | ------------------------- |
-| Vitalii Dorofeev          | <ikocz@plaiaundi.net> | <Web / Coordinación>      |
-| Oier Eguiazabal           | <ikodb@plaiaundi.com> | <Programación / BBDD >    |
+| Vitalii Dorofeev          | <ikocz@plaiaundi.net> | Web / Coordinación      |
+| Oier Eguiazabal           | <ikodb@plaiaundi.com> | Programación / BBDD    |
 | Maria Jose Ceron Montufar | <ikepl@plaiaundi.net> | <...>                     |
 
 ## Índice de la documentación
@@ -38,8 +38,8 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 | Herramienta       | Versión | Para qué                              |
 | ----------------- | ------- | ------------------------------------- |
-| JDK               | <21>    | Compilar y ejecutar la aplicación     |
-| <MySQL / MariaDB> | <8.0>   | Base de datos                         |
+| JDK               | 25    | Compilar y ejecutar la aplicación     |
+| MySQL | 8.0.46   | Base de datos                         |
 | <Conector JDBC>   | <...>   | Conexión de Java con la base de datos |
 | Navegador web     | Actual  | Ver la web                            |
 

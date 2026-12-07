@@ -1,13 +1,10 @@
 # Documentación de Programación
 
-<!-- LAB 02: sustituid lo que está entre < > y borrad estos comentarios. -->
-
 ## Clases principales
 
 | Clase | Paquete | Responsabilidad |
 | --- | --- | --- |
 | Grupo4eva1 | reto1 | Lanza el programa. |
-| <...> | <...> | <...> |
 
 ## Cómo generar el Javadoc
 

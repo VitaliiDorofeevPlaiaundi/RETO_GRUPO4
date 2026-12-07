@@ -16,12 +16,17 @@ EVENTOS_USUARIOS (Inicio PK FK → EVENTOS.Inicio, Fin PK FK → EVENTOS.Fin, Ub
 
 | Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
 | --- | --- | --- | --- |
-| USUARIOS – USUARIOS | 1:N | Un usuario hace 0 o muchas reservas; cada reserva pertenece a un solo usuario | `ON DELETE RESTRICT`: no se puede borrar un usuario con reservas |
-| <...> | <...> | <...> | <...> |
+| USUARIOS – USUARIOS | 1:N | Un usuario lidera a 0 o más usuarios. Un usuario es liderado por 0 o 1 usuario. | `ON DELETE SET NULL` |
+| USUARIOS – ASIENTOS | 1:N | Un usario reserva 0 o más asientos. Un asiento es resevado por 0 o 1 usuario. | `ON DELETE SET NULL` |
+| USUARIOS – ASIENTOS | 1:1 | Un usario ocupa un asiento. Un asiento es ocupado por 0 o 1 usuario. | `ON DELETE SET NULL` |
+| EVENTOS – USUARIOS | N:M | Un usario participa en 0 o más eventos. | `ON DELETE SET NULL` |
+| EVENTOS – INVITADOS | N:M | Un invitado imparte un evento. Un evento es impartido por 1 o más invitados. | `ON DELETE RESTRICT` |
 
 ## Transformación desde el modelo E-R
 
-<Qué entidades o relaciones del DER han cambiado al pasar a tablas. Por ejemplo: la relación N:M entre USUARIO y ACTIVIDAD se convierte en la tabla INSCRIPCION.>
+Al pasar el diagrama E-R al modelo relacional necesitamos dos tablas extra a la hora de representar las relaciones N:M.
+Una de ellas es la relación entre eventos y usarios, ya que no queremos repetir toda la información del evento por cada usuario apuntado en él.
+La otra es lo mismo, pero con invitados. No queremos repetir toda la información del evento por cada invitado en él.
 
 ## Diagrama (opcional, Mermaid)
 
