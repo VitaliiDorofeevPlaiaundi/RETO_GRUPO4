@@ -6,9 +6,9 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 | Integrante                | Usuario Git           | Responsabilidad principal |
 | ------------------------- | --------------------- | ------------------------- |
-| Vitalii Dorofeev          | <ikocz@plaiaundi.net> | Web / Coordinación      |
-| Oier Eguiazabal           | <ikodb@plaiaundi.com> | Programación / BBDD    |
-| Maria Jose Ceron Montufar | <ikepl@plaiaundi.net> | <...>                     |
+| Vitalii Dorofeev          | ikocz@plaiaundi.net | Web / Coordinación      |
+| Oier Eguiazabal           | ikodb@plaiaundi.com | Programación / BBDD    |
+| Maria Jose Ceron Montufar | ikepl@plaiaundi.net |                     |
 
 ## Índice de la documentación
 
@@ -40,15 +40,15 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 | ----------------- | ------- | ------------------------------------- |
 | JDK               | 25    | Compilar y ejecutar la aplicación     |
 | MySQL | 8.0.46   | Base de datos                         |
-| <Conector JDBC>   | <...>   | Conexión de Java con la base de datos |
+| Conector JDBC   | 8   | Conexión de Java con la base de datos |
 | Navegador web     | Actual  | Ver la web                            |
 
 ### Orden de puesta en marcha
 
 1. Crear la base de datos: ver [guía de reconstrucción](docs/bbdd/README.md).
-2. <Abrir el proyecto Java en Eclipse y configurar la conexión en ...>
-3. <Abrir web/index.html en el navegador.>
+2. Abrir el proyecto Java en Eclipse y lanzar el main.
+3. Abrir web/index.html en el navegador.
 
 ### Dependencias entre partes
 
-<Qué parte necesita a cuál. Ejemplo: la aplicación Java no arranca sin la base de datos creada.>
+Por ahora no hay dependencias.
