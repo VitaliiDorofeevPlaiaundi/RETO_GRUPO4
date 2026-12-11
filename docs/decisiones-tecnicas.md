@@ -3,14 +3,14 @@
 <!-- LAB 05: tres decisiones, mejor de módulos distintos. Cada una con al menos
      una alternativa real descartada. El ejemplo DT-01 es orientativo: sustituidlo. -->
 
-## DT-01. Tabla intermedia para usuarios y actividades
+## DT-01. Tablas intermedias para usuarios e invitados con eventos
 
 - **Módulo:** Bases de Datos
-- **Fecha:** <2026-11-xx>
-- **Contexto:** un usuario puede apuntarse a varias actividades y cada actividad tiene varios usuarios.
+- **Fecha:** 2026-11-30
+- **Contexto:** Un usuario puede apuntarse a varios eventos y un evento es realizado por varios invitados.
 - **Alternativas consideradas:**
-  1. Guardar la lista de actividades en una columna de texto de `usuario`. Descartada: no permite claves foráneas ni consultar por actividad.
-  2. Tabla intermedia `inscripcion(id_usuario, id_actividad, fecha)`.
+  1. Utilizar una tabla de relación de grado 3 para unir usuarios, eventos e invitados.
+  2. Tablas intermedias `EVENTOS_INVITADOS (Inicio, Fin, Ubicación, DocIDInvitado)` y `EVENTOS_USUARIOS (Inicio, Fin, Ubicación, DocIDUsuario)`.
 - **Decisión:** opción 2.
 - **Consecuencias:** la clase `InscripcionDAO` gestiona la tabla; la web necesita una página de inscripciones.
 

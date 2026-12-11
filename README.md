@@ -6,9 +6,9 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 | Integrante                | Usuario Git           | Responsabilidad principal |
 | ------------------------- | --------------------- | ------------------------- |
-| Vitalii Dorofeev          | ikocz@plaiaundi.net | Web / Coordinación      |
-| Oier Eguiazabal           | ikodb@plaiaundi.com | Programación / BBDD    |
-| Maria Jose Ceron Montufar | ikepl@plaiaundi.net |                     |
+| Vitalii Dorofeev          | ikocz@plaiaundi.net   | Web / Coordinación        |
+| Oier Eguiazabal           | ikodb@plaiaundi.com   | Programación / BBDD       |
+| Maria Jose Ceron Montufar | ikepl@plaiaundi.net   |                           |
 
 ## Índice de la documentación
 
