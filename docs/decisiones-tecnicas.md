@@ -14,14 +14,14 @@
 - **Decisión:** opción 2.
 - **Consecuencias:** la clase `InscripcionDAO` gestiona la tabla; la web necesita una página de inscripciones.
 
-## DT-02. <Título de la decisión>
+## DT-02. estilos.css
 
-- **Módulo:** <Programación / Bases de Datos / Lenguajes de Marcas>
-- **Fecha:** <...>
-- **Contexto:** <qué problema había que resolver>
+- **Módulo:** Lenguajes de Marcas
+- **Fecha:** 2026-10-02
+- **Contexto:** Varios ficheros css con los mismos estilos repetidos para cada página
 - **Alternativas consideradas:**
-  1. <alternativa descartada y por qué>
-  2. <alternativa elegida>
+  1. Craer un fichero css comun con estilos repetidos y varios ficheros css pequieños para cada página.
+  2. Crear un fichero css para todas páginas. Poner estilo especifico de cada págino dentro de él.
 - **Decisión:** <...>
 - **Consecuencias:** <qué implica para el resto del proyecto>
 
