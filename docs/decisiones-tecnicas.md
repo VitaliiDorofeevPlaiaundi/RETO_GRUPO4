@@ -12,26 +12,15 @@
   1. Utilizar una tabla de relación de grado 3 para unir usuarios, eventos e invitados.
   2. Tablas intermedias `EVENTOS_INVITADOS (Inicio, Fin, Ubicación, DocIDInvitado)` y `EVENTOS_USUARIOS (Inicio, Fin, Ubicación, DocIDUsuario)`.
 - **Decisión:** opción 2.
-- **Consecuencias:** la clase `InscripcionDAO` gestiona la tabla; la web necesita una página de inscripciones.
+- **Consecuencias:** Como hemos utilizado dos tablas intermedias evitamos la redundancia. Con una tabla de grado 3 tendríamos una tupla por usuario de todos los invitados.
 
-## DT-02. <Título de la decisión>
+## DT-03. Iniciar sesión, registrar usuarios y menus como funciones
 
-- **Módulo:** <Programación / Bases de Datos / Lenguajes de Marcas>
-- **Fecha:** <...>
-- **Contexto:** <qué problema había que resolver>
+- **Módulo:** Programación
+- **Fecha:** 2026-12-01
+- **Contexto:** Teníamos todo el funcionamiento del programa dentro del main, lo cual dificultaba la legibilidad.
 - **Alternativas consideradas:**
-  1. <alternativa descartada y por qué>
-  2. <alternativa elegida>
-- **Decisión:** <...>
-- **Consecuencias:** <qué implica para el resto del proyecto>
-
-## DT-03. <Título de la decisión>
-
-- **Módulo:** <...>
-- **Fecha:** <...>
-- **Contexto:** <...>
-- **Alternativas consideradas:**
-  1. <...>
-  2. <...>
-- **Decisión:** <...>
-- **Consecuencias:** <...>
+  1. Dejar todo en el main.
+  2. Modularizar el programa, separando varias partes en funciones diferentes.
+- **Decisión:** Opción 2.
+- **Consecuencias:** Mayor legibilidad.
