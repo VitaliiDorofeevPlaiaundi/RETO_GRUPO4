@@ -6,20 +6,20 @@
 
 ## Variables
 
-| Variable                   | Valor       | Uso                                                                |
-| -------------------------- | ----------- | ------------------------------------------------------------------ |
-| `--fondo`                  | `#050812`   | fondo primario                                                     |
-| `--panel`                  | `#0b1223`   | el fondo de los elementos en la página (formularios, sectiones...) |
-| `--borde`                  | `#1a2943`   | borderes de los elementos (tarjetas, formulario...)                |
-| `--texto`                  | `#ffffff`   | Color de texto general                                             |
-| `--texto-sec`              | `#f0f2f6`   | Color de texto secundario                                          |
-| `--cian`                   | `<#00d9ed>` | Color que se repite varios veces                                   |
-| `--rosa`                   | `#ff2455`   | Color que se repite varios veces                                   |
-| `--font-size-sec`          | `25px`      | Texto secundario                                                   |
-| `--font-size-tit-h1:`      | `33px`      | Titulos de primer grado                                            |
-| `--font-size-tit-h2:`      | `45px`      | Titulos de segundo grado                                           |
-| `--font-size-tit-h1-movil` | `20px`      | Titulos de primer grado en los moviles                             |
-| `--font-size-tit-h2-movil` | `18px`      | Titulos de segundo grado en los moviles                            |
+| Variable                   | Valor     | Uso                                                                |
+| -------------------------- | --------- | ------------------------------------------------------------------ |
+| `--fondo`                  | `#050812` | fondo primario                                                     |
+| `--panel`                  | `#0b1223` | el fondo de los elementos en la página (formularios, sectiones...) |
+| `--borde`                  | `#1a2943` | borderes de los elementos (tarjetas, formulario...)                |
+| `--texto`                  | `#ffffff` | Color de texto general                                             |
+| `--texto-sec`              | `#f0f2f6` | Color de texto secundario                                          |
+| `--cian`                   | `#00d9ed` | Color que se repite varios veces                                   |
+| `--rosa`                   | `#ff2455` | Color que se repite varios veces                                   |
+| `--font-size-sec`          | `25px`    | Texto secundario                                                   |
+| `--font-size-tit-h1:`      | `33px`    | Titulos de primer grado                                            |
+| `--font-size-tit-h2:`      | `45px`    | Titulos de segundo grado                                           |
+| `--font-size-tit-h1-movil` | `20px`    | Titulos de primer grado en los moviles                             |
+| `--font-size-tit-h2-movil` | `18px`    | Titulos de segundo grado en los moviles                            |
 
 ## Clases reutilizables
 
@@ -33,8 +33,8 @@
 | `.menu`             | Todas las páginas            | Menú horizontal; los elances en lista                     |
 | `.footer-comun`     | Todas las páginas            | Footer; agrupa los elementos del footer                   |
 | `.footer-superior`  | Todas las páginas            | Footer; footer superior estilo                            |
-| `.footer-inferior`  | Todas las páginas            | <Footer; footer inferior estilo                           |
-| `.eventos`          | index.html, eventos.html     | <Menú horizontal; en columna en móvil>                    |
+| `.footer-inferior`  | Todas las páginas            | Footer; footer inferior estilo                            |
+| `.eventos`          | index.html, eventos.html     | Menú horizontal; en columna en móvil                      |
 | `.contenedor`       | miCuenta.html, conexion.html | Contenido de la página                                    |
 
 ## Diseño adaptable

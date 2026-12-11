@@ -3,8 +3,8 @@
 ## Guía rápida
 
 - **Ver la web:** abrir `web/index.html` en el navegador, o usar la extensión Live Server de VS Code.
-- **Cambiar colores y tipografía:** variables de `:root` en `<web/css/estilos.css>` (ver [estilos.md](estilos.md)).
-- **Añadir una página:** <crearla a partir de ... y añadir su enlace al menú de todas las páginas>.
+- **Cambiar colores y tipografía:** variables de `:root` en `web/css/estilos.css` (ver [estilos.md](estilos.md)).
+- **Añadir una página:** crearla a partir de ... y añadir su enlace al menú de todas las páginas.
 
 ## Mapa de navegación
 
@@ -36,7 +36,7 @@ flowchart TD
 
 ## Componentes importantes por página
 
-<Formulario de sitios.html sirve para reservar los sitios>
+Formulario de sitios.html sirve para reservar los sitios
 
 ## Formularios
 
@@ -51,10 +51,10 @@ flowchart TD
 
 | Comprobación                          | Estado | Observaciones                         |
 | ------------------------------------- | ------ | ------------------------------------- |
-| `lang` en `<html>`                    | Sí     |                                       |
+| `lang` en `html`                      | Sí     |                                       |
 | `alt` en todas las imágenes           | Sí     |                                       |
-| `<label>` en todos los campos         | Sí     |                                       |
-| Un solo `<h1>` por página             | Sí     |                                       |
+| `label` en todos los campos           | Sí     |                                       |
+| Un solo `h1` por página               | Sí     |                                       |
 | Validador W3C sin errores             | Sí     |                                       |
 | Lighthouse, accesibilidad (Equal Web) | 97.4   | index.html, No hemos visto Lighthouse |
 | accesibilidad (Equal Web)             | 95.4   | eventos.html                          |

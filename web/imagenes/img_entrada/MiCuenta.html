@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta - Euskal Encounter</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+
+<body>
+<div class="container-inicio">
+    <a class="presentación" href="../Reto_01/index.html">
+        <img src="../Reto_01/img/simbolo.jpg" alt="Logotipo de Euskal Encounter">
+        <h1>EUSKAL ENCOUNTER</h1>
+    </a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-hamburguesa" aria-label="Abrir o cerrar menú">
+        <span></span><span></span><span></span>
+    </label>
+    <nav class="navigacción" aria-label="Navegación principal">
+        <ul class="menu">
+                <li><a href="../Reto_01/index.html">Inicio</a></li>
+                <li><a href="../Reto/Conexion.html">Información</a></li>
+                <li><a href="../Eventos/eventos.html">Eventos</a></li>
+                <li><a href="../Reto_01/index.html#galeria">Galería</a></li>
+                <li><a href="../Eventos/sitios.html">Recinto</a></li>
+                <li><a href="../Reto/MiCuenta.html">Mi cuenta</a></li>
+                <li><a href="../Reto_01/index.html#enlaces-legales">Enlaces legales</a></li>
+        </ul>
+    </nav>
+</div>
+    <main class="contenedor">
+        <nav class="navegacion">
+            <a href="../Reto_01/index.html">Inicio</a>
+            <span> > </span>
+            <a href="MiCuenta.html">Mi cuenta</a>
+        </nav>
+        <header>
+            <p class="edicion">━ &nbsp; EUSKAL ENCOUNTER - EDICIÓN 34</p>
+
+            <h1>
+                VUELVE A<br>
+                CONECTAR.<br>
+                <span>TU COMUNIDAD<br>TE ESPERA.</span>
+            </h1>
+
+            <p class="descripcion">
+                Un mismo punto de encuentro para tu pasión por
+                la tecnología, el gaming y la cultura digital.
+            </p>
+
+            <div class="imagen-evento">
+                <img src="Evento.jpeg"
+                     alt="Imagen de uno de nuestros eventos">
+            </div>
+        </header>
+
+        <section class="tarjeta">
+            <p class="area">🔒 &nbsp; ÁREA DE PARTICIPANTES</p>
+            <h2>Entra en tu cuenta</h2>
+            <p class="texto-formulario">
+                Accede para gestionar tu participación en
+                Euskal Encounter.
+            </p>
+
+            <form action="Conexion.html" method="get">
+
+                <label for="email">Correo electrónico</label>
+
+                <div class="campo">
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="tu@email.com"
+                           required>
+
+                    <span>✉</span>
+                </div>
+
+                <label for="contraseña">Contraseña</label>
+
+                <div class="campo">
+                    <input type="password" id="contraseña" name="contraseña" placeholder="Introduce tu contraseña" required>
+
+                    <button type="button" id="mostrar" onclick="mostrarContraseña()">👁</button>
+                </div>
+
+                <div class="opciones">
+
+                    <label class="recordar">
+                        <input type="checkbox" name="recordar">
+                        Recuérdame
+                    </label>
+
+                    <a href="Recuperar.html">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+
+                </div>
+
+                <button type="submit" class="boton-entrar">
+                    ENTRAR EN MI CUENTA &nbsp; →
+                </button>
+            </form>
+            <div class="crear-cuenta">
+                <p>
+                    ¿Primera vez aquí?
+                    <a href="Registro.html">Crear cuenta</a>
+                </p>
+            </div>
+            <p class="privacidad">
+                🔐 Tus datos se tratan según nuestra política de privacidad.
+            </p>
+        </section>
+
+    </main>
+
+<footer class="footer-comun">
+    <div class="footer-superior">
+        <a class="footer-marca" href="../Reto_01/index.html">
+            <img src="../Reto_01/img/simbolo.jpg" alt="">
+            <span>EUSKAL <strong>ENCOUNTER</strong></span>
+        </a>
+        <nav aria-label="Enlaces del pie de página">
+            <ul>
+            <li><a href="../Reto_01/index.html">Inicio</a></li>
+            <li><a href="../Reto/Conexion.html">Información</a></li>
+            <li><a href="../Eventos/eventos.html">Eventos</a></li>
+            <li><a href="../Eventos/sitios.html">Recinto</a></li>
+            <li><a href="../Reto/MiCuenta.html">Mi cuenta</a></li>
+            <li><a href="../Reto_01/index.html#enlaces-legales">Aviso legal</a></li>
+            <li><a href="../Reto_01/index.html#enlaces-legales">Privacidad</a></li>
+            <li><a href="../Reto_01/index.html#enlaces-legales">Cookies</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="footer-inferior">
+        <p>© 2026 Euskal Encounter. Todos los derechos reservados.</p>
+        <span>TECNOLOGÍA · COMUNIDAD · PASIÓN</span>
+    </div>
+</footer>
+</body>
+</html>
