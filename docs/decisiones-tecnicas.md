@@ -1,4 +1,5 @@
 # Decisiones técnicas
+
 <!-- LAB 05: tres decisiones, mejor de módulos distintos. Cada una con al menos
      una alternativa real descartada. El ejemplo DT-01 es orientativo: sustituidlo. -->
 
@@ -34,5 +35,3 @@
   2. Modularizar el programa, separando varias partes en funciones diferentes.
 - **Decisión:** Opción 2.
 - **Consecuencias:** Mayor legibilidad.
-
-
