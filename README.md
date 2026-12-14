@@ -4,11 +4,11 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 ## Equipo
 
-| Integrante                | Usuario Git           | Responsabilidad principal |
-| ------------------------- | --------------------- | ------------------------- |
-| Vitalii Dorofeev          | ikocz@plaiaundi.net | Web / Coordinación      |
-| Oier Eguiazabal           | ikodb@plaiaundi.com | Programación / BBDD    |
-| Maria Jose Ceron Montufar | ikepl@plaiaundi.net |                     |
+| Integrante                | Usuario Git         | Responsabilidad principal |
+| ------------------------- | ------------------- | ------------------------- |
+| Vitalii Dorofeev          | ikocz@plaiaundi.net | Web / Coordinación        |
+| Oier Eguiazabal           | ikodb@plaiaundi.com | Programación / BBDD       |
+| Maria Jose Ceron Montufar | ikepl@plaiaundi.net |                           |
 
 ## Índice de la documentación
 
@@ -32,16 +32,27 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 
 ## Cómo empezar
 
-<!-- LAB 05: completad este apartado con las dependencias reales. -->
+| Herramienta              | Versión                             |
+| ------------------------ | ----------------------------------- |
+| Visual Studio Code       | v.1.86 o superior                   |
+| Eclipse IDE              | 2025-12                             |
+| SQBD - MySQL Workbench   | v.26.10 o superior                  |
+| MySQL Connector/J        | v.26.10 (misma versión que el SQBD) |
+| JDK                      | 25                                  |
+| Java Class Library (JCL) | 25                                  |
+
+| Componente       | Depende de                    |
+| ---------------- | ----------------------------- |
+| El código fuente | JDK, Java Class Library (JCL) |
 
 ### Requisitos
 
-| Herramienta       | Versión | Para qué                              |
-| ----------------- | ------- | ------------------------------------- |
-| JDK               | 25    | Compilar y ejecutar la aplicación     |
-| MySQL | 8.0.46   | Base de datos                         |
-| Conector JDBC   | 8   | Conexión de Java con la base de datos |
-| Navegador web     | Actual  | Ver la web                            |
+| Herramienta   | Versión | Para qué                              |
+| ------------- | ------- | ------------------------------------- |
+| JDK           | 25      | Compilar y ejecutar la aplicación     |
+| MySQL         | 8.0.46  | Base de datos                         |
+| Conector JDBC | 8       | Conexión de Java con la base de datos |
+| Navegador web | Actual  | Ver la web                            |
 
 ### Orden de puesta en marcha
 
