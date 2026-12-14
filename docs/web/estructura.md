@@ -11,11 +11,11 @@
 ```mermaid
 flowchart TD
     Menú[Menú];
-    Menú <--> index[index.html] ;
-    Menú <--> conexion[conexion.html];
-    Menú <--> eventos[eventos.html];
-    Menú <--> miCuenta[miCuenta.html];
-    Menú <--> sitios[sitios.html];
+    Menú -- index[index.html] ;
+    Menú -- conexion[conexion.html];
+    Menú -- eventos[eventos.html];
+    Menú -- miCuenta[miCuenta.html];
+    Menú -- sitios[sitios.html];
 ```
 
 ## Páginas
