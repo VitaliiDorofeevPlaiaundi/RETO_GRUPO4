@@ -1,8 +1,5 @@
 # Modelo relacional
 
-<!-- LAB 03: una línea por tabla. Marcad la clave primaria con PK y cada clave
-     foránea con FK → TABLA.columna. El ejemplo es genérico: sustituidlo. -->
-
 ```text
 USUARIOS (DocID PK, Nombre, Contraseña, Afiliación, CorreoElectronico, Información, IDLider FK → USUARIOS.DocID)
 INVITADOS (DocID PK, Nombre, Apellidos, Telefono, Información)
