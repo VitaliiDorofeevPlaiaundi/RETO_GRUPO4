@@ -20,8 +20,8 @@ public class Grupo4eva1 {
 	/**
 	 * Registra el usuario con un usuario y contraseña.
 	 * 
-	 * @param nombre: Nombre de usuario con el que el usuario quiere registrar.
-	 * @param contra: Contraseña que el usuario quiere registrar.
+	 * @param nombre Nombre de usuario con el que el usuario quiere registrar.
+	 * @param contra Contraseña que el usuario quiere registrar.
 	 * @return 0 si no se ha podido registrar el usuario porque ya existe otro con
 	 *         ese nombre. 1 si ha podido
 	 *         registrar el usuario.
@@ -62,8 +62,8 @@ public class Grupo4eva1 {
 	 * Inicia sesión y cambia el valor de sesión iniciada al índice del usuario que
 	 * inicia.
 	 * 
-	 * @param usuario: Nombre de usuario con el que se quiere iniciar sesión.
-	 * @param contra:  Contraseña del usuario.
+	 * @param usuario Nombre de usuario con el que se quiere iniciar sesión.
+	 * @param contra  Contraseña del usuario.
 	 * @author Oier
 	 */
 	private static void inicio(String usuario, String contra) {
@@ -82,7 +82,7 @@ public class Grupo4eva1 {
 	/**
 	 * Enseña el menú indicado
 	 * 
-	 * @param menu: Es el identificador del menú que queremos enseñar.
+	 * @param menu Es el identificador del menú que queremos enseñar.
 	 * @author Oier
 	 */
 	public static void ensenarMenu(int menu) {

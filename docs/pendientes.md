@@ -5,8 +5,8 @@
 
 **Tipos:** *Pendiente* = falta por hacer · *Error conocido* = existe y falla · *Mejora* = funciona, pero podría ir mejor.
 
-| ID | Tipo | Módulo | Ubicación | Descripción | Prioridad |
-| --- | --- | --- | --- | --- | --- |
-| P-01 | Pendiente | Programación | `UsuarioService.buscarUsuario` | Sustituir la lista en memoria por una consulta SQL | Alta |
-| E-01 | Error conocido | Web | `contacto.html` | El campo teléfono no tiene `<label>` | Media |
-| M-01 | Mejora | BBDD | tabla `reserva` | Índice por fecha para acelerar búsquedas | Baja |
+| ID   | Tipo      | Módulo       | Ubicación         | Descripción                                                                         | Prioridad |
+| ---  | ---       | ---          | ---               | ---                                                                                 | --- |
+| P-01 | Pendiente | Programación | `programacion/src/reto1/Grupo4eva1.java` | Reescribir el código utilzando las clases correspondientes a las entidades de BBDD. | alta |
+| P-02 | Pendiente | Lenguaje de marcas | `web/` | Crear funcionalidades web con Javascript. | alta |
+| P-03 | Pendiente | Entornos de desarrollo | `pendientes.md` | Modificar este documento con las tareas pendientes. | altísima |
