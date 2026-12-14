@@ -31,7 +31,6 @@ Sitio web y aplicación creados para manejar los datos de Euskal Encounter. Sirv
 | `evidencias/`   | Historiales Git, revisiones y auditoría       |
 
 ## Cómo empezar
-
 <!-- LAB 05: completad este apartado con las dependencias reales. -->
 
 ### Requisitos
