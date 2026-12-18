@@ -25,9 +25,14 @@
 
 | # | Deficiencia | Dónde | Gravedad | Corregida en (lo rellena el equipo auditado) |
 | --- | --- | --- | --- | --- |
-| 1 | Pendientes, errores conocidos y mejoras: Documentados por el equipo de Zinemaldia | [text](https://github.com/JulenValbu/reto-zinemaldi/blob/main/docs/pendientes.md) | Media |  |
-| 2 | Si metes algo que no sea un número como contraseña salta un error no tratado. (se puede atrapar con sc.nextLine() y tratarlo luego) | [text](https://github.com/JulenValbu/reto-zinemaldi/blob/main/programacion/src/reto1/plaiaundi/Reto1Grupo2.java) | Grave | |
-| 
+| 1 | Si metes algo que no sea un número como contraseña salta un error no tratado. (se puede atrapar con sc.nextLine() y tratarlo luego) | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/programacion/src/reto1/plaiaundi/Reto1Grupo2.java) | Grave | | |
+| 2 | Pendientes, errores conocidos y mejoras: Documentados por el equipo de Zinemaldia | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/docs/pendientes.md) | Media |  |
+| 3 | Mapa de navegación esta mal organizada. En vez de: entradas --> donosti, donosti --> entrada; poner: entradas <--> donosti   | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/docs/web/estructura.md) | Leve ||
+| 4 | Nombres de algunas son demasiado largos y no aportan información.   | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/web/img) | Leve ||
+| 5 | Falta quitar los comentarios de lab-03 | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/) | Leve ||
+| 6 | Falta quitar los comentarios de lab-05 | [Enlace](https://github.com/JulenValbu/reto-zinemaldi/blob/main/) | Leve | |
+| 7 | Falta poner comentarios al inicio de cada bloque principal del HTML. | web/HTML/Conoce Donosti.html, web/HTML/Pagina web zinemaldi.html, web/HTML/entradas.html |Leve | |
+| 8 | Los nombres de ficheros HTML tienen espacios. | web/HTML/Conoce Donosti.html, web/HTML/Pagina web zinemaldi.html | Leve || 
 
 ## Lo mejor de esta documentación
 
