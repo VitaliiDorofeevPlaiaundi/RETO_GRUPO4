@@ -9,7 +9,7 @@
 ## Cómo generar el Javadoc
 
 1. En Eclipse: *Project → Generate Javadoc…*
-2. Javadoc command: `<ruta-del-JDK>/bin/javadoc`
+2. Javadoc command: `ruta-del-JDK>/bin/javadoc`
 3. Visibilidad: *Protected*.
 4. Destination: `docs/programacion/javadoc`
 5. *Extra Javadoc options*: `-encoding UTF-8 -charset UTF-8 -docencoding UTF-8`
